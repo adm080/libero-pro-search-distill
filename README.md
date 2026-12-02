@@ -24,6 +24,10 @@ The published models are evaluated zero-shot. This method learns from simulator 
 benchmark's tasks (on fresh layouts only), so it belongs with reward-trained policies, and the fair
 comparison is the first row: the same model, on the same episodes, before and after.
 
+**Model weights:** the best model's fine-tuned action expert (v3.ir, 1.1 GB) is a download on the
+[v3.ir release](https://github.com/adm080/libero-pro-search-distill/releases/tag/v3.ir). See
+[Using the weights](#using-the-weights).
+
 ## Why this works
 
 π0.5 generates actions with flow matching: it starts from Gaussian noise and turns it into an action
@@ -122,6 +126,9 @@ study/
   test_*.py              unit and CPU checks (DYCORS, memory, fused optimizer step, ...)
   plans/                 registered run plans, written before the runs
   runs/, reports/        every report (Markdown); raw episodes, videos and checkpoints are not included
+weights/
+  LICENSE-WEIGHTS.md     license and modification notice for the released weights
+  v3ir-training-meta.json   training data, recipe and base checkpoint of the released model
 ```
 
 ## Reproducing
@@ -129,11 +136,41 @@ study/
 You need an NVIDIA GPU with 16 GB (I used an RTX 5070 Ti), [LIBERO-PRO](https://github.com/Zxy-MLlab/LIBERO-PRO),
 [LeRobot](https://github.com/huggingface/lerobot) and the π0.5 LIBERO weights from
 [Physical Intelligence's openpi](https://github.com/Physical-Intelligence/openpi). Environment setup and
-artifact checksums are in [`study/README.md`](study/README.md) and `study/fetch_artifacts.py`. Model weights,
-datasets and simulator assets are not redistributed here.
+artifact checksums are in [`study/README.md`](study/README.md) and `study/fetch_artifacts.py`. The base
+model, datasets and simulator assets are not redistributed here; only the trained action expert is
+(see [Using the weights](#using-the-weights)).
 
 A full round (night search, about 4 h of training, 4 h of evaluation) ran on one desktop, with a second
 PC sharing the search and evaluation (`pc2_coordinator.py`).
+
+## Using the weights
+
+The release holds only the part of π0.5 that was trained: the action expert, 430,098,464 parameters in
+208 tensors (the EMA weights, exactly the file that scored 741/2000).
+
+| File | SHA-256 |
+|---|---|
+| [`pi05-libero-pro-v3ir-action-expert.safetensors`](https://github.com/adm080/libero-pro-search-distill/releases/download/v3.ir/pi05-libero-pro-v3ir-action-expert.safetensors) (1,097,571,856 bytes) | `de6c48f2e9c6f0c7056115b93d1190a8ca9d43fd30c510d38e303c84f8ecc3e3` |
+
+It replaces the action expert of the base checkpoint
+[`lerobot/pi05_libero_base`](https://huggingface.co/lerobot/pi05_libero_base) at revision
+`5fcf06fc42b6717e22ab885fd381a096574b12c7`, with openpi's LIBERO normalization statistics. From the
+`study/` folder:
+
+```powershell
+python fetch_artifacts.py model        # tokenizer and processor configs (lerobot/pi05_libero_finetuned_v044)
+huggingface-cli download lerobot/pi05_libero_base --revision 5fcf06fc42b6717e22ab885fd381a096574b12c7 --local-dir downloads/pi05-libero-base
+curl -o downloads/pi05-libero-base/norm_stats.json https://storage.googleapis.com/openpi-assets/checkpoints/pi05_libero/assets/physical-intelligence/libero/norm_stats.json
+python make_official_checkpoint.py     # writes checkpoints/pi05-libero-official
+python serve_policy_official.py --adapter path/to/pi05-libero-pro-v3ir-action-expert.safetensors
+```
+
+`serve_policy_official.py` loads the base policy, checks that every tensor in the file matches a
+parameter of the policy, and swaps them in. The training configuration is in
+[`weights/v3ir-training-meta.json`](weights/v3ir-training-meta.json).
+
+The weights are a modified version of π0.5 and are released under the Gemma Terms of Use, not the MIT
+license: see [`weights/LICENSE-WEIGHTS.md`](weights/LICENSE-WEIGHTS.md).
 
 ## How this was built
 
@@ -153,4 +190,6 @@ I designed and directed the experiments. Most of the code was written with AI co
 Munarbek Aidaraliev, Data Science & Mathematics, Saint Joseph's University ·
 [LinkedIn](https://www.linkedin.com/in/munarbek-aidaraliev-645b163b1/)
 
-Code: MIT license (see [LICENSE](LICENSE)). Third-party models, datasets and libraries keep their own licenses.
+Code: MIT license (see [LICENSE](LICENSE)). The released weights: Gemma Terms of Use (see
+[weights/LICENSE-WEIGHTS.md](weights/LICENSE-WEIGHTS.md)). Third-party models, datasets and
+libraries keep their own licenses.
