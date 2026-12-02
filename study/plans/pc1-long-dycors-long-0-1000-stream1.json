@@ -1,0 +1,28 @@
+{
+ "server_script": "serve_policy_official.py",
+ "stages": [
+  {
+   "name": "long-dycors-long-0-1000-stream1",
+   "output": "runs/long-dycors-long-0-1000-stream1",
+   "script": "long_dycors.py",
+   "report": "report_scene_dycors.py",
+   "about": "Long 0, scene 1000: alphabet soup + tomato sauce -> basket; one of the two items placed",
+   "args": [
+    "--scenes",
+    "libero_10_swap:0:1000",
+    "--budget",
+    "128",
+    "--target",
+    "3",
+    "--workers",
+    "8",
+    "--replan",
+    "5",
+    "--seed",
+    "7",
+    "--stream",
+    "1"
+   ]
+  }
+ ]
+}

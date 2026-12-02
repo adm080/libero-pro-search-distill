@@ -1,0 +1,300 @@
+{
+ "registered": "2026-10-24 ~03:00, the user's direction: the product is a training system that finds valuable success data really fast with little compute; the knobs are its engine. Knob benchmark on v3.ir (741/2000), LIBERO-PRO Spatial 7 fresh layouts 1116 / 1139 / 1123 (round 4: exactly 1 success in 15 search tries each, so success is possible but rare). One trial = scene x arm x 1,000 evaluations, never stopped early, 8 simulators, replan 5, progress objective, new basis per restart, ejection filter. Arms: resample (fresh noise every episode, the baseline), DYCORS over 8 (production), 16 and 32 noise directions (experiment 1), DYCORS over 8 directions + a temperature knob s = 1 + 0.5 u in [0.5, 1.5] (experiment 2). Score (knob_report.py): distinct clean successes (end-effector paths >= 2 cm RMS apart) per hour and per 1,000 evaluations, evaluations to the first success. knob-probe first: what each knob does to pi0.5's first five actions. One supervisor (a second pool sharing the server gave only +7% throughput: 104 s per round each vs 56 s alone; the GPU is the bottleneck), scene-major order 1116, 1139, 1123 (1123 resampled 3/8 in the concurrency test, so it is the moderate layout and runs last). Added 03:05 after the smoke test (DYCORS-32 + temperature 3/16 on 1116, all at s = 0.56-0.80; resampling 0/16): resample at a fixed s = 0.7 per layout, temperature alone with no search. Added ~07:00: branching search (branch_search.py: rollouts restart from exactly restored moments of the best failed rollouts, p_fresh 0.25, nodes every 2 replans, budget 1,000 x 220 steps) after the 1116 knob arms, with asynchronous resampling (--p-fresh 1) as its control and a temperature 0.7 variant (resampling at 0.7 was 203/808 successes vs 152/1000 at 1.0). Changed ~07:30 after 1116's temperature-0.7 trial (208 successes in 832 tries but 14 distinct, 9.4 distinct per hour, vs 152 / 26 / 14.6 at temperature 1.0: lower temperature = more reliable but repetitive): branch-t0.7 dropped; resampling at temperature 1.3 added per layout (does more spread give more distinct data?); DYCORS-8 with --objective novelty added on 1116 and 1139 (a success within 2 cm RMS of an earlier one scores 0.5, so the search looks for new successes instead of re-finding one). Moved ~09:20: dycors8-novelty right after dycors8 on 1116 (at 300 tries DYCORS-8 had 83 successes but 9 distinct at 2 cm vs resampling 50 / 14 and temperature 1.3 34 / 18: success-seeking re-finds one success). Moved ~09:45: layout 1123's arms to PC1 (plans/knob-bench-plan-pc1.json) once the Ackley run ended.",
+ "server_script": "serve_policy_v3ir.py",
+ "stages": [
+  {
+   "name": "knob-probe",
+   "script": "knob_probe.py",
+   "output": "runs/knob/probe",
+   "report": "knob_report.py",
+   "args": [
+    "--scenes",
+    "libero_spatial_swap:7:1116",
+    "libero_spatial_swap:7:1139",
+    "libero_spatial_swap:7:1123"
+   ]
+  },
+  {
+   "name": "knob-s7-1116-resample",
+   "script": "knob_bench.py",
+   "output": "runs/knob/s7-1116-resample",
+   "report": "knob_report.py",
+   "args": [
+    "--scene",
+    "libero_spatial_swap:7:1116",
+    "--budget",
+    "1000",
+    "--method",
+    "resample"
+   ]
+  },
+  {
+   "name": "knob-s7-1116-resample-t0.7",
+   "script": "knob_bench.py",
+   "output": "runs/knob/s7-1116-resample-t0.7",
+   "report": "knob_report.py",
+   "args": [
+    "--scene",
+    "libero_spatial_swap:7:1116",
+    "--budget",
+    "1000",
+    "--method",
+    "resample",
+    "--temperature",
+    "0.7"
+   ]
+  },
+  {
+   "name": "knob-s7-1116-resample-t1.3",
+   "script": "knob_bench.py",
+   "output": "runs/knob/s7-1116-resample-t1.3",
+   "report": "knob_report.py",
+   "args": [
+    "--scene",
+    "libero_spatial_swap:7:1116",
+    "--budget",
+    "1000",
+    "--method",
+    "resample",
+    "--temperature",
+    "1.3"
+   ]
+  },
+  {
+   "name": "knob-s7-1116-dycors8",
+   "script": "knob_bench.py",
+   "output": "runs/knob/s7-1116-dycors8",
+   "report": "knob_report.py",
+   "args": [
+    "--scene",
+    "libero_spatial_swap:7:1116",
+    "--budget",
+    "1000",
+    "--method",
+    "dycors",
+    "--dirs",
+    "8"
+   ]
+  },
+  {
+   "name": "knob-s7-1116-dycors8-novelty",
+   "script": "knob_bench.py",
+   "output": "runs/knob/s7-1116-dycors8-novelty",
+   "report": "knob_report.py",
+   "args": [
+    "--scene",
+    "libero_spatial_swap:7:1116",
+    "--budget",
+    "1000",
+    "--method",
+    "dycors",
+    "--dirs",
+    "8",
+    "--objective",
+    "novelty"
+   ]
+  },
+  {
+   "name": "knob-s7-1116-dycors8t",
+   "script": "knob_bench.py",
+   "output": "runs/knob/s7-1116-dycors8t",
+   "report": "knob_report.py",
+   "args": [
+    "--scene",
+    "libero_spatial_swap:7:1116",
+    "--budget",
+    "1000",
+    "--method",
+    "dycors",
+    "--dirs",
+    "8",
+    "--temperature",
+    "knob"
+   ]
+  },
+  {
+   "name": "knob-s7-1116-dycors16",
+   "script": "knob_bench.py",
+   "output": "runs/knob/s7-1116-dycors16",
+   "report": "knob_report.py",
+   "args": [
+    "--scene",
+    "libero_spatial_swap:7:1116",
+    "--budget",
+    "1000",
+    "--method",
+    "dycors",
+    "--dirs",
+    "16"
+   ]
+  },
+  {
+   "name": "knob-s7-1116-dycors32",
+   "script": "knob_bench.py",
+   "output": "runs/knob/s7-1116-dycors32",
+   "report": "knob_report.py",
+   "args": [
+    "--scene",
+    "libero_spatial_swap:7:1116",
+    "--budget",
+    "1000",
+    "--method",
+    "dycors",
+    "--dirs",
+    "32"
+   ]
+  },
+  {
+   "name": "knob-s7-1116-async",
+   "script": "branch_search.py",
+   "output": "runs/knob/s7-1116-async",
+   "report": "knob_report.py",
+   "args": [
+    "--scene",
+    "libero_spatial_swap:7:1116",
+    "--p-fresh",
+    "1.0"
+   ]
+  },
+  {
+   "name": "knob-s7-1116-branch",
+   "script": "branch_search.py",
+   "output": "runs/knob/s7-1116-branch",
+   "report": "knob_report.py",
+   "args": [
+    "--scene",
+    "libero_spatial_swap:7:1116"
+   ]
+  },
+  {
+   "name": "knob-s7-1139-resample",
+   "script": "knob_bench.py",
+   "output": "runs/knob/s7-1139-resample",
+   "report": "knob_report.py",
+   "args": [
+    "--scene",
+    "libero_spatial_swap:7:1139",
+    "--budget",
+    "1000",
+    "--method",
+    "resample"
+   ]
+  },
+  {
+   "name": "knob-s7-1139-resample-t0.7",
+   "script": "knob_bench.py",
+   "output": "runs/knob/s7-1139-resample-t0.7",
+   "report": "knob_report.py",
+   "args": [
+    "--scene",
+    "libero_spatial_swap:7:1139",
+    "--budget",
+    "1000",
+    "--method",
+    "resample",
+    "--temperature",
+    "0.7"
+   ]
+  },
+  {
+   "name": "knob-s7-1139-resample-t1.3",
+   "script": "knob_bench.py",
+   "output": "runs/knob/s7-1139-resample-t1.3",
+   "report": "knob_report.py",
+   "args": [
+    "--scene",
+    "libero_spatial_swap:7:1139",
+    "--budget",
+    "1000",
+    "--method",
+    "resample",
+    "--temperature",
+    "1.3"
+   ]
+  },
+  {
+   "name": "knob-s7-1139-dycors8",
+   "script": "knob_bench.py",
+   "output": "runs/knob/s7-1139-dycors8",
+   "report": "knob_report.py",
+   "args": [
+    "--scene",
+    "libero_spatial_swap:7:1139",
+    "--budget",
+    "1000",
+    "--method",
+    "dycors",
+    "--dirs",
+    "8"
+   ]
+  },
+  {
+   "name": "knob-s7-1139-dycors8t",
+   "script": "knob_bench.py",
+   "output": "runs/knob/s7-1139-dycors8t",
+   "report": "knob_report.py",
+   "args": [
+    "--scene",
+    "libero_spatial_swap:7:1139",
+    "--budget",
+    "1000",
+    "--method",
+    "dycors",
+    "--dirs",
+    "8",
+    "--temperature",
+    "knob"
+   ]
+  },
+  {
+   "name": "knob-s7-1139-dycors16",
+   "script": "knob_bench.py",
+   "output": "runs/knob/s7-1139-dycors16",
+   "report": "knob_report.py",
+   "args": [
+    "--scene",
+    "libero_spatial_swap:7:1139",
+    "--budget",
+    "1000",
+    "--method",
+    "dycors",
+    "--dirs",
+    "16"
+   ]
+  },
+  {
+   "name": "knob-s7-1139-dycors32",
+   "script": "knob_bench.py",
+   "output": "runs/knob/s7-1139-dycors32",
+   "report": "knob_report.py",
+   "args": [
+    "--scene",
+    "libero_spatial_swap:7:1139",
+    "--budget",
+    "1000",
+    "--method",
+    "dycors",
+    "--dirs",
+    "32"
+   ]
+  },
+  {
+   "name": "knob-s7-1139-dycors8-novelty",
+   "script": "knob_bench.py",
+   "output": "runs/knob/s7-1139-dycors8-novelty",
+   "report": "knob_report.py",
+   "args": [
+    "--scene",
+    "libero_spatial_swap:7:1139",
+    "--budget",
+    "1000",
+    "--method",
+    "dycors",
+    "--dirs",
+    "8",
+    "--objective",
+    "novelty"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "registered": "2026-10-20T23:31 local; user-directed split of the long DYCORS test: one stage per scene. PC2 takes stages from the front (long_dycors_pc2.py) from the end of tonight's search; this PC takes the last unclaimed stage once its benchmark test is done (long_dycors_pc1.py), or, if PC2 has started them all, half of the running scene's remaining budget as a second independent restart stream. Claims: runs/long-dycors-claims/<stage>, created atomically.",
+ "server_script": "serve_policy_official.py",
+ "stages": [
+  {
+   "name": "long-dycors-object-4-1001",
+   "output": "runs/long-dycors-object-4-1001",
+   "script": "long_dycors.py",
+   "report": "report_scene_dycors.py",
+   "about": "Object 4, scene 1001: ketchup -> basket; best short-search try ended 12 cm short",
+   "args": [
+    "--scenes",
+    "libero_object_swap:4:1001",
+    "--budget",
+    "1000",
+    "--target",
+    "3",
+    "--workers",
+    "8",
+    "--replan",
+    "5",
+    "--seed",
+    "7"
+   ]
+  },
+  {
+   "name": "long-dycors-goal-2-1000",
+   "output": "runs/long-dycors-goal-2-1000",
+   "script": "long_dycors.py",
+   "report": "report_scene_dycors.py",
+   "about": "Goal 2, scene 1000: wine bottle on top of the cabinet; 28 cm short, no progress",
+   "args": [
+    "--scenes",
+    "libero_goal_swap:2:1000",
+    "--budget",
+    "1000",
+    "--target",
+    "3",
+    "--workers",
+    "8",
+    "--replan",
+    "5",
+    "--seed",
+    "7"
+   ]
+  },
+  {
+   "name": "long-dycors-long-0-1000",
+   "output": "runs/long-dycors-long-0-1000",
+   "script": "long_dycors.py",
+   "report": "report_scene_dycors.py",
+   "about": "Long 0, scene 1000: alphabet soup + tomato sauce -> basket; one of the two items placed",
+   "args": [
+    "--scenes",
+    "libero_10_swap:0:1000",
+    "--budget",
+    "1000",
+    "--target",
+    "3",
+    "--workers",
+    "8",
+    "--replan",
+    "5",
+    "--seed",
+    "7"
+   ]
+  }
+ ]
+}

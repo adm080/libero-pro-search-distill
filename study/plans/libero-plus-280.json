@@ -1,0 +1,1974 @@
+{
+  "benchmark": "libero_plus",
+  "trials_per_task": 1,
+  "subset_per_category_per_suite": 10,
+  "selection": "all standard tasks; Plus variants ordered by fixed name hash before inference",
+  "suites": [
+    "libero_spatial",
+    "libero_object",
+    "libero_goal",
+    "libero_10"
+  ],
+  "jobs": [
+    {
+      "suite": "libero_spatial",
+      "task_id": 91,
+      "episode": 0,
+      "category": "Background Textures",
+      "difficulty": 1
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 39,
+      "episode": 0,
+      "category": "Background Textures",
+      "difficulty": 1
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 37,
+      "episode": 0,
+      "category": "Background Textures",
+      "difficulty": 3
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 129,
+      "episode": 0,
+      "category": "Background Textures",
+      "difficulty": 1
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 41,
+      "episode": 0,
+      "category": "Background Textures",
+      "difficulty": 2
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 252,
+      "episode": 0,
+      "category": "Background Textures",
+      "difficulty": 2
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 235,
+      "episode": 0,
+      "category": "Background Textures",
+      "difficulty": 1
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 206,
+      "episode": 0,
+      "category": "Background Textures",
+      "difficulty": 3
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 60,
+      "episode": 0,
+      "category": "Background Textures",
+      "difficulty": 3
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 111,
+      "episode": 0,
+      "category": "Background Textures",
+      "difficulty": 1
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 709,
+      "episode": 0,
+      "category": "Camera Viewpoints",
+      "difficulty": 1
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 950,
+      "episode": 0,
+      "category": "Camera Viewpoints",
+      "difficulty": 3
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 705,
+      "episode": 0,
+      "category": "Camera Viewpoints",
+      "difficulty": 1
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 805,
+      "episode": 0,
+      "category": "Camera Viewpoints",
+      "difficulty": 4
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 610,
+      "episode": 0,
+      "category": "Camera Viewpoints",
+      "difficulty": 1
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 714,
+      "episode": 0,
+      "category": "Camera Viewpoints",
+      "difficulty": 1
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 664,
+      "episode": 0,
+      "category": "Camera Viewpoints",
+      "difficulty": 2
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 859,
+      "episode": 0,
+      "category": "Camera Viewpoints",
+      "difficulty": 2
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 810,
+      "episode": 0,
+      "category": "Camera Viewpoints",
+      "difficulty": 2
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 889,
+      "episode": 0,
+      "category": "Camera Viewpoints",
+      "difficulty": 4
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 1314,
+      "episode": 0,
+      "category": "Language Instructions",
+      "difficulty": 3
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 1368,
+      "episode": 0,
+      "category": "Language Instructions",
+      "difficulty": 2
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 1350,
+      "episode": 0,
+      "category": "Language Instructions",
+      "difficulty": 4
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 1185,
+      "episode": 0,
+      "category": "Language Instructions",
+      "difficulty": 2
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 1064,
+      "episode": 0,
+      "category": "Language Instructions",
+      "difficulty": 3
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 1170,
+      "episode": 0,
+      "category": "Language Instructions",
+      "difficulty": 1
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 1130,
+      "episode": 0,
+      "category": "Language Instructions",
+      "difficulty": 4
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 1095,
+      "episode": 0,
+      "category": "Language Instructions",
+      "difficulty": 2
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 1205,
+      "episode": 0,
+      "category": "Language Instructions",
+      "difficulty": 1
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 1282,
+      "episode": 0,
+      "category": "Language Instructions",
+      "difficulty": 1
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 2281,
+      "episode": 0,
+      "category": "Light Conditions",
+      "difficulty": 2
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 2348,
+      "episode": 0,
+      "category": "Light Conditions",
+      "difficulty": 3
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 2363,
+      "episode": 0,
+      "category": "Light Conditions",
+      "difficulty": 1
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 2271,
+      "episode": 0,
+      "category": "Light Conditions",
+      "difficulty": 2
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 2143,
+      "episode": 0,
+      "category": "Light Conditions",
+      "difficulty": 3
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 2365,
+      "episode": 0,
+      "category": "Light Conditions",
+      "difficulty": 1
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 2164,
+      "episode": 0,
+      "category": "Light Conditions",
+      "difficulty": 3
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 2237,
+      "episode": 0,
+      "category": "Light Conditions",
+      "difficulty": 3
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 2334,
+      "episode": 0,
+      "category": "Light Conditions",
+      "difficulty": 3
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 2299,
+      "episode": 0,
+      "category": "Light Conditions",
+      "difficulty": 1
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 1797,
+      "episode": 0,
+      "category": "Objects Layout",
+      "difficulty": 3
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 1982,
+      "episode": 0,
+      "category": "Objects Layout",
+      "difficulty": 2
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 1942,
+      "episode": 0,
+      "category": "Objects Layout",
+      "difficulty": 3
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 1961,
+      "episode": 0,
+      "category": "Objects Layout",
+      "difficulty": 2
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 1768,
+      "episode": 0,
+      "category": "Objects Layout",
+      "difficulty": 5
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 1777,
+      "episode": 0,
+      "category": "Objects Layout",
+      "difficulty": 3
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 1920,
+      "episode": 0,
+      "category": "Objects Layout",
+      "difficulty": 3
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 1998,
+      "episode": 0,
+      "category": "Objects Layout",
+      "difficulty": 4
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 2088,
+      "episode": 0,
+      "category": "Objects Layout",
+      "difficulty": 3
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 1946,
+      "episode": 0,
+      "category": "Objects Layout",
+      "difficulty": 4
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 339,
+      "episode": 0,
+      "category": "Robot Initial States",
+      "difficulty": 2
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 399,
+      "episode": 0,
+      "category": "Robot Initial States",
+      "difficulty": 1
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 416,
+      "episode": 0,
+      "category": "Robot Initial States",
+      "difficulty": 5
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 370,
+      "episode": 0,
+      "category": "Robot Initial States",
+      "difficulty": 1
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 362,
+      "episode": 0,
+      "category": "Robot Initial States",
+      "difficulty": 1
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 574,
+      "episode": 0,
+      "category": "Robot Initial States",
+      "difficulty": 2
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 525,
+      "episode": 0,
+      "category": "Robot Initial States",
+      "difficulty": 3
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 529,
+      "episode": 0,
+      "category": "Robot Initial States",
+      "difficulty": 1
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 356,
+      "episode": 0,
+      "category": "Robot Initial States",
+      "difficulty": 5
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 445,
+      "episode": 0,
+      "category": "Robot Initial States",
+      "difficulty": 5
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 1436,
+      "episode": 0,
+      "category": "Sensor Noise",
+      "difficulty": 4
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 1508,
+      "episode": 0,
+      "category": "Sensor Noise",
+      "difficulty": 2
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 1458,
+      "episode": 0,
+      "category": "Sensor Noise",
+      "difficulty": 2
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 1546,
+      "episode": 0,
+      "category": "Sensor Noise",
+      "difficulty": 2
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 1430,
+      "episode": 0,
+      "category": "Sensor Noise",
+      "difficulty": 4
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 1580,
+      "episode": 0,
+      "category": "Sensor Noise",
+      "difficulty": 3
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 1601,
+      "episode": 0,
+      "category": "Sensor Noise",
+      "difficulty": 4
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 1647,
+      "episode": 0,
+      "category": "Sensor Noise",
+      "difficulty": 3
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 1710,
+      "episode": 0,
+      "category": "Sensor Noise",
+      "difficulty": 2
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 1638,
+      "episode": 0,
+      "category": "Sensor Noise",
+      "difficulty": 1
+    },
+    {
+      "suite": "libero_object",
+      "task_id": 230,
+      "episode": 0,
+      "category": "Background Textures",
+      "difficulty": 1
+    },
+    {
+      "suite": "libero_object",
+      "task_id": 222,
+      "episode": 0,
+      "category": "Background Textures",
+      "difficulty": 1
+    },
+    {
+      "suite": "libero_object",
+      "task_id": 174,
+      "episode": 0,
+      "category": "Background Textures",
+      "difficulty": 3
+    },
+    {
+      "suite": "libero_object",
+      "task_id": 122,
+      "episode": 0,
+      "category": "Background Textures",
+      "difficulty": 3
+    },
+    {
+      "suite": "libero_object",
+      "task_id": 78,
+      "episode": 0,
+      "category": "Background Textures",
+      "difficulty": 4
+    },
+    {
+      "suite": "libero_object",
+      "task_id": 104,
+      "episode": 0,
+      "category": "Background Textures",
+      "difficulty": 3
+    },
+    {
+      "suite": "libero_object",
+      "task_id": 84,
+      "episode": 0,
+      "category": "Background Textures",
+      "difficulty": 3
+    },
+    {
+      "suite": "libero_object",
+      "task_id": 19,
+      "episode": 0,
+      "category": "Background Textures",
+      "difficulty": 3
+    },
+    {
+      "suite": "libero_object",
+      "task_id": 244,
+      "episode": 0,
+      "category": "Background Textures",
+      "difficulty": 5
+    },
+    {
+      "suite": "libero_object",
+      "task_id": 236,
+      "episode": 0,
+      "category": "Background Textures",
+      "difficulty": 3
+    },
+    {
+      "suite": "libero_object",
+      "task_id": 824,
+      "episode": 0,
+      "category": "Camera Viewpoints",
+      "difficulty": 5
+    },
+    {
+      "suite": "libero_object",
+      "task_id": 846,
+      "episode": 0,
+      "category": "Camera Viewpoints",
+      "difficulty": 5
+    },
+    {
+      "suite": "libero_object",
+      "task_id": 1009,
+      "episode": 0,
+      "category": "Camera Viewpoints",
+      "difficulty": 1
+    },
+    {
+      "suite": "libero_object",
+      "task_id": 1013,
+      "episode": 0,
+      "category": "Camera Viewpoints",
+      "difficulty": 1
+    },
+    {
+      "suite": "libero_object",
+      "task_id": 966,
+      "episode": 0,
+      "category": "Camera Viewpoints",
+      "difficulty": 4
+    },
+    {
+      "suite": "libero_object",
+      "task_id": 755,
+      "episode": 0,
+      "category": "Camera Viewpoints",
+      "difficulty": 3
+    },
+    {
+      "suite": "libero_object",
+      "task_id": 976,
+      "episode": 0,
+      "category": "Camera Viewpoints",
+      "difficulty": 5
+    },
+    {
+      "suite": "libero_object",
+      "task_id": 649,
+      "episode": 0,
+      "category": "Camera Viewpoints",
+      "difficulty": 2
+    },
+    {
+      "suite": "libero_object",
+      "task_id": 901,
+      "episode": 0,
+      "category": "Camera Viewpoints",
+      "difficulty": 5
+    },
+    {
+      "suite": "libero_object",
+      "task_id": 865,
+      "episode": 0,
+      "category": "Camera Viewpoints",
+      "difficulty": 5
+    },
+    {
+      "suite": "libero_object",
+      "task_id": 1059,
+      "episode": 0,
+      "category": "Language Instructions",
+      "difficulty": 2
+    },
+    {
+      "suite": "libero_object",
+      "task_id": 1282,
+      "episode": 0,
+      "category": "Language Instructions",
+      "difficulty": 3
+    },
+    {
+      "suite": "libero_object",
+      "task_id": 1358,
+      "episode": 0,
+      "category": "Language Instructions",
+      "difficulty": 4
+    },
+    {
+      "suite": "libero_object",
+      "task_id": 1134,
+      "episode": 0,
+      "category": "Language Instructions",
+      "difficulty": 1
+    },
+    {
+      "suite": "libero_object",
+      "task_id": 1318,
+      "episode": 0,
+      "category": "Language Instructions",
+      "difficulty": 5
+    },
+    {
+      "suite": "libero_object",
+      "task_id": 1152,
+      "episode": 0,
+      "category": "Language Instructions",
+      "difficulty": 4
+    },
+    {
+      "suite": "libero_object",
+      "task_id": 1289,
+      "episode": 0,
+      "category": "Language Instructions",
+      "difficulty": 3
+    },
+    {
+      "suite": "libero_object",
+      "task_id": 1142,
+      "episode": 0,
+      "category": "Language Instructions",
+      "difficulty": 1
+    },
+    {
+      "suite": "libero_object",
+      "task_id": 1262,
+      "episode": 0,
+      "category": "Language Instructions",
+      "difficulty": 4
+    },
+    {
+      "suite": "libero_object",
+      "task_id": 1191,
+      "episode": 0,
+      "category": "Language Instructions",
+      "difficulty": 1
+    },
+    {
+      "suite": "libero_object",
+      "task_id": 2415,
+      "episode": 0,
+      "category": "Light Conditions",
+      "difficulty": 4
+    },
+    {
+      "suite": "libero_object",
+      "task_id": 2223,
+      "episode": 0,
+      "category": "Light Conditions",
+      "difficulty": 5
+    },
+    {
+      "suite": "libero_object",
+      "task_id": 2506,
+      "episode": 0,
+      "category": "Light Conditions",
+      "difficulty": 5
+    },
+    {
+      "suite": "libero_object",
+      "task_id": 2439,
+      "episode": 0,
+      "category": "Light Conditions",
+      "difficulty": 3
+    },
+    {
+      "suite": "libero_object",
+      "task_id": 2364,
+      "episode": 0,
+      "category": "Light Conditions",
+      "difficulty": 5
+    },
+    {
+      "suite": "libero_object",
+      "task_id": 2483,
+      "episode": 0,
+      "category": "Light Conditions",
+      "difficulty": 4
+    },
+    {
+      "suite": "libero_object",
+      "task_id": 2339,
+      "episode": 0,
+      "category": "Light Conditions",
+      "difficulty": 4
+    },
+    {
+      "suite": "libero_object",
+      "task_id": 2325,
+      "episode": 0,
+      "category": "Light Conditions",
+      "difficulty": 3
+    },
+    {
+      "suite": "libero_object",
+      "task_id": 2448,
+      "episode": 0,
+      "category": "Light Conditions",
+      "difficulty": 4
+    },
+    {
+      "suite": "libero_object",
+      "task_id": 2482,
+      "episode": 0,
+      "category": "Light Conditions",
+      "difficulty": 2
+    },
+    {
+      "suite": "libero_object",
+      "task_id": 2021,
+      "episode": 0,
+      "category": "Objects Layout",
+      "difficulty": 5
+    },
+    {
+      "suite": "libero_object",
+      "task_id": 2088,
+      "episode": 0,
+      "category": "Objects Layout",
+      "difficulty": 3
+    },
+    {
+      "suite": "libero_object",
+      "task_id": 2163,
+      "episode": 0,
+      "category": "Objects Layout",
+      "difficulty": 5
+    },
+    {
+      "suite": "libero_object",
+      "task_id": 2052,
+      "episode": 0,
+      "category": "Objects Layout",
+      "difficulty": 1
+    },
+    {
+      "suite": "libero_object",
+      "task_id": 2026,
+      "episode": 0,
+      "category": "Objects Layout",
+      "difficulty": 5
+    },
+    {
+      "suite": "libero_object",
+      "task_id": 1911,
+      "episode": 0,
+      "category": "Objects Layout",
+      "difficulty": 2
+    },
+    {
+      "suite": "libero_object",
+      "task_id": 1990,
+      "episode": 0,
+      "category": "Objects Layout",
+      "difficulty": 2
+    },
+    {
+      "suite": "libero_object",
+      "task_id": 2159,
+      "episode": 0,
+      "category": "Objects Layout",
+      "difficulty": 5
+    },
+    {
+      "suite": "libero_object",
+      "task_id": 1864,
+      "episode": 0,
+      "category": "Objects Layout",
+      "difficulty": 1
+    },
+    {
+      "suite": "libero_object",
+      "task_id": 1932,
+      "episode": 0,
+      "category": "Objects Layout",
+      "difficulty": 5
+    },
+    {
+      "suite": "libero_object",
+      "task_id": 423,
+      "episode": 0,
+      "category": "Robot Initial States",
+      "difficulty": 4
+    },
+    {
+      "suite": "libero_object",
+      "task_id": 532,
+      "episode": 0,
+      "category": "Robot Initial States",
+      "difficulty": 2
+    },
+    {
+      "suite": "libero_object",
+      "task_id": 516,
+      "episode": 0,
+      "category": "Robot Initial States",
+      "difficulty": 4
+    },
+    {
+      "suite": "libero_object",
+      "task_id": 315,
+      "episode": 0,
+      "category": "Robot Initial States",
+      "difficulty": 3
+    },
+    {
+      "suite": "libero_object",
+      "task_id": 311,
+      "episode": 0,
+      "category": "Robot Initial States",
+      "difficulty": 5
+    },
+    {
+      "suite": "libero_object",
+      "task_id": 340,
+      "episode": 0,
+      "category": "Robot Initial States",
+      "difficulty": 1
+    },
+    {
+      "suite": "libero_object",
+      "task_id": 510,
+      "episode": 0,
+      "category": "Robot Initial States",
+      "difficulty": 2
+    },
+    {
+      "suite": "libero_object",
+      "task_id": 527,
+      "episode": 0,
+      "category": "Robot Initial States",
+      "difficulty": 2
+    },
+    {
+      "suite": "libero_object",
+      "task_id": 342,
+      "episode": 0,
+      "category": "Robot Initial States",
+      "difficulty": 4
+    },
+    {
+      "suite": "libero_object",
+      "task_id": 567,
+      "episode": 0,
+      "category": "Robot Initial States",
+      "difficulty": 4
+    },
+    {
+      "suite": "libero_object",
+      "task_id": 1754,
+      "episode": 0,
+      "category": "Sensor Noise",
+      "difficulty": 1
+    },
+    {
+      "suite": "libero_object",
+      "task_id": 1598,
+      "episode": 0,
+      "category": "Sensor Noise",
+      "difficulty": 4
+    },
+    {
+      "suite": "libero_object",
+      "task_id": 1692,
+      "episode": 0,
+      "category": "Sensor Noise",
+      "difficulty": 4
+    },
+    {
+      "suite": "libero_object",
+      "task_id": 1476,
+      "episode": 0,
+      "category": "Sensor Noise",
+      "difficulty": 2
+    },
+    {
+      "suite": "libero_object",
+      "task_id": 1483,
+      "episode": 0,
+      "category": "Sensor Noise",
+      "difficulty": 2
+    },
+    {
+      "suite": "libero_object",
+      "task_id": 1800,
+      "episode": 0,
+      "category": "Sensor Noise",
+      "difficulty": 4
+    },
+    {
+      "suite": "libero_object",
+      "task_id": 1723,
+      "episode": 0,
+      "category": "Sensor Noise",
+      "difficulty": 2
+    },
+    {
+      "suite": "libero_object",
+      "task_id": 1621,
+      "episode": 0,
+      "category": "Sensor Noise",
+      "difficulty": 3
+    },
+    {
+      "suite": "libero_object",
+      "task_id": 1498,
+      "episode": 0,
+      "category": "Sensor Noise",
+      "difficulty": 4
+    },
+    {
+      "suite": "libero_object",
+      "task_id": 1396,
+      "episode": 0,
+      "category": "Sensor Noise",
+      "difficulty": 2
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 9,
+      "episode": 0,
+      "category": "Background Textures",
+      "difficulty": 4
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 123,
+      "episode": 0,
+      "category": "Background Textures",
+      "difficulty": 2
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 229,
+      "episode": 0,
+      "category": "Background Textures",
+      "difficulty": 1
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 14,
+      "episode": 0,
+      "category": "Background Textures",
+      "difficulty": 2
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 228,
+      "episode": 0,
+      "category": "Background Textures",
+      "difficulty": 3
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 106,
+      "episode": 0,
+      "category": "Background Textures",
+      "difficulty": 2
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 256,
+      "episode": 0,
+      "category": "Background Textures",
+      "difficulty": 3
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 25,
+      "episode": 0,
+      "category": "Background Textures",
+      "difficulty": 3
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 129,
+      "episode": 0,
+      "category": "Background Textures",
+      "difficulty": 2
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 58,
+      "episode": 0,
+      "category": "Background Textures",
+      "difficulty": 3
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 762,
+      "episode": 0,
+      "category": "Camera Viewpoints",
+      "difficulty": 5
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 1051,
+      "episode": 0,
+      "category": "Camera Viewpoints",
+      "difficulty": 3
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 1039,
+      "episode": 0,
+      "category": "Camera Viewpoints",
+      "difficulty": 2
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 863,
+      "episode": 0,
+      "category": "Camera Viewpoints",
+      "difficulty": 4
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 1069,
+      "episode": 0,
+      "category": "Camera Viewpoints",
+      "difficulty": 3
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 922,
+      "episode": 0,
+      "category": "Camera Viewpoints",
+      "difficulty": 3
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 949,
+      "episode": 0,
+      "category": "Camera Viewpoints",
+      "difficulty": 4
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 1071,
+      "episode": 0,
+      "category": "Camera Viewpoints",
+      "difficulty": 2
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 904,
+      "episode": 0,
+      "category": "Camera Viewpoints",
+      "difficulty": 5
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 953,
+      "episode": 0,
+      "category": "Camera Viewpoints",
+      "difficulty": 3
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 1290,
+      "episode": 0,
+      "category": "Language Instructions",
+      "difficulty": 5
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 1118,
+      "episode": 0,
+      "category": "Language Instructions",
+      "difficulty": 2
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 1493,
+      "episode": 0,
+      "category": "Language Instructions",
+      "difficulty": 5
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 1500,
+      "episode": 0,
+      "category": "Language Instructions",
+      "difficulty": 5
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 1333,
+      "episode": 0,
+      "category": "Language Instructions",
+      "difficulty": 5
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 1246,
+      "episode": 0,
+      "category": "Language Instructions",
+      "difficulty": 4
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 1123,
+      "episode": 0,
+      "category": "Language Instructions",
+      "difficulty": 4
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 1131,
+      "episode": 0,
+      "category": "Language Instructions",
+      "difficulty": 5
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 1488,
+      "episode": 0,
+      "category": "Language Instructions",
+      "difficulty": 5
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 1478,
+      "episode": 0,
+      "category": "Language Instructions",
+      "difficulty": 5
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 2443,
+      "episode": 0,
+      "category": "Light Conditions",
+      "difficulty": 2
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 2312,
+      "episode": 0,
+      "category": "Light Conditions",
+      "difficulty": 2
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 2536,
+      "episode": 0,
+      "category": "Light Conditions",
+      "difficulty": 1
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 2541,
+      "episode": 0,
+      "category": "Light Conditions",
+      "difficulty": null
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 2405,
+      "episode": 0,
+      "category": "Light Conditions",
+      "difficulty": 1
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 2461,
+      "episode": 0,
+      "category": "Light Conditions",
+      "difficulty": null
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 2342,
+      "episode": 0,
+      "category": "Light Conditions",
+      "difficulty": null
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 2411,
+      "episode": 0,
+      "category": "Light Conditions",
+      "difficulty": null
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 2521,
+      "episode": 0,
+      "category": "Light Conditions",
+      "difficulty": 2
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 2466,
+      "episode": 0,
+      "category": "Light Conditions",
+      "difficulty": 4
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 2182,
+      "episode": 0,
+      "category": "Objects Layout",
+      "difficulty": 1
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 2234,
+      "episode": 0,
+      "category": "Objects Layout",
+      "difficulty": 2
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 1908,
+      "episode": 0,
+      "category": "Objects Layout",
+      "difficulty": 1
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 1920,
+      "episode": 0,
+      "category": "Objects Layout",
+      "difficulty": 5
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 2221,
+      "episode": 0,
+      "category": "Objects Layout",
+      "difficulty": 3
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 2299,
+      "episode": 0,
+      "category": "Objects Layout",
+      "difficulty": 5
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 2167,
+      "episode": 0,
+      "category": "Objects Layout",
+      "difficulty": 5
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 2216,
+      "episode": 0,
+      "category": "Objects Layout",
+      "difficulty": 5
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 2139,
+      "episode": 0,
+      "category": "Objects Layout",
+      "difficulty": 2
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 1953,
+      "episode": 0,
+      "category": "Objects Layout",
+      "difficulty": 3
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 605,
+      "episode": 0,
+      "category": "Robot Initial States",
+      "difficulty": 2
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 636,
+      "episode": 0,
+      "category": "Robot Initial States",
+      "difficulty": 3
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 422,
+      "episode": 0,
+      "category": "Robot Initial States",
+      "difficulty": 3
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 329,
+      "episode": 0,
+      "category": "Robot Initial States",
+      "difficulty": 3
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 286,
+      "episode": 0,
+      "category": "Robot Initial States",
+      "difficulty": 3
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 640,
+      "episode": 0,
+      "category": "Robot Initial States",
+      "difficulty": 3
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 538,
+      "episode": 0,
+      "category": "Robot Initial States",
+      "difficulty": 4
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 580,
+      "episode": 0,
+      "category": "Robot Initial States",
+      "difficulty": 2
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 336,
+      "episode": 0,
+      "category": "Robot Initial States",
+      "difficulty": 3
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 425,
+      "episode": 0,
+      "category": "Robot Initial States",
+      "difficulty": 5
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 1550,
+      "episode": 0,
+      "category": "Sensor Noise",
+      "difficulty": 1
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 1540,
+      "episode": 0,
+      "category": "Sensor Noise",
+      "difficulty": 1
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 1701,
+      "episode": 0,
+      "category": "Sensor Noise",
+      "difficulty": 4
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 1589,
+      "episode": 0,
+      "category": "Sensor Noise",
+      "difficulty": 2
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 1605,
+      "episode": 0,
+      "category": "Sensor Noise",
+      "difficulty": 2
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 1644,
+      "episode": 0,
+      "category": "Sensor Noise",
+      "difficulty": 2
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 1588,
+      "episode": 0,
+      "category": "Sensor Noise",
+      "difficulty": 1
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 1578,
+      "episode": 0,
+      "category": "Sensor Noise",
+      "difficulty": 3
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 1846,
+      "episode": 0,
+      "category": "Sensor Noise",
+      "difficulty": 2
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 1558,
+      "episode": 0,
+      "category": "Sensor Noise",
+      "difficulty": 3
+    },
+    {
+      "suite": "libero_10",
+      "task_id": 0,
+      "episode": 0,
+      "category": "Background Textures",
+      "difficulty": 4
+    },
+    {
+      "suite": "libero_10",
+      "task_id": 3,
+      "episode": 0,
+      "category": "Background Textures",
+      "difficulty": 4
+    },
+    {
+      "suite": "libero_10",
+      "task_id": 148,
+      "episode": 0,
+      "category": "Background Textures",
+      "difficulty": 4
+    },
+    {
+      "suite": "libero_10",
+      "task_id": 285,
+      "episode": 0,
+      "category": "Background Textures",
+      "difficulty": 2
+    },
+    {
+      "suite": "libero_10",
+      "task_id": 117,
+      "episode": 0,
+      "category": "Background Textures",
+      "difficulty": 5
+    },
+    {
+      "suite": "libero_10",
+      "task_id": 153,
+      "episode": 0,
+      "category": "Background Textures",
+      "difficulty": 3
+    },
+    {
+      "suite": "libero_10",
+      "task_id": 11,
+      "episode": 0,
+      "category": "Background Textures",
+      "difficulty": 1
+    },
+    {
+      "suite": "libero_10",
+      "task_id": 251,
+      "episode": 0,
+      "category": "Background Textures",
+      "difficulty": 4
+    },
+    {
+      "suite": "libero_10",
+      "task_id": 26,
+      "episode": 0,
+      "category": "Background Textures",
+      "difficulty": 4
+    },
+    {
+      "suite": "libero_10",
+      "task_id": 239,
+      "episode": 0,
+      "category": "Background Textures",
+      "difficulty": 5
+    },
+    {
+      "suite": "libero_10",
+      "task_id": 879,
+      "episode": 0,
+      "category": "Camera Viewpoints",
+      "difficulty": 5
+    },
+    {
+      "suite": "libero_10",
+      "task_id": 693,
+      "episode": 0,
+      "category": "Camera Viewpoints",
+      "difficulty": 2
+    },
+    {
+      "suite": "libero_10",
+      "task_id": 780,
+      "episode": 0,
+      "category": "Camera Viewpoints",
+      "difficulty": 5
+    },
+    {
+      "suite": "libero_10",
+      "task_id": 713,
+      "episode": 0,
+      "category": "Camera Viewpoints",
+      "difficulty": 2
+    },
+    {
+      "suite": "libero_10",
+      "task_id": 808,
+      "episode": 0,
+      "category": "Camera Viewpoints",
+      "difficulty": 5
+    },
+    {
+      "suite": "libero_10",
+      "task_id": 1009,
+      "episode": 0,
+      "category": "Camera Viewpoints",
+      "difficulty": 5
+    },
+    {
+      "suite": "libero_10",
+      "task_id": 844,
+      "episode": 0,
+      "category": "Camera Viewpoints",
+      "difficulty": 5
+    },
+    {
+      "suite": "libero_10",
+      "task_id": 1061,
+      "episode": 0,
+      "category": "Camera Viewpoints",
+      "difficulty": 5
+    },
+    {
+      "suite": "libero_10",
+      "task_id": 710,
+      "episode": 0,
+      "category": "Camera Viewpoints",
+      "difficulty": 1
+    },
+    {
+      "suite": "libero_10",
+      "task_id": 954,
+      "episode": 0,
+      "category": "Camera Viewpoints",
+      "difficulty": 5
+    },
+    {
+      "suite": "libero_10",
+      "task_id": 1116,
+      "episode": 0,
+      "category": "Language Instructions",
+      "difficulty": 2
+    },
+    {
+      "suite": "libero_10",
+      "task_id": 1412,
+      "episode": 0,
+      "category": "Language Instructions",
+      "difficulty": 5
+    },
+    {
+      "suite": "libero_10",
+      "task_id": 1269,
+      "episode": 0,
+      "category": "Language Instructions",
+      "difficulty": 2
+    },
+    {
+      "suite": "libero_10",
+      "task_id": 1428,
+      "episode": 0,
+      "category": "Language Instructions",
+      "difficulty": 1
+    },
+    {
+      "suite": "libero_10",
+      "task_id": 1256,
+      "episode": 0,
+      "category": "Language Instructions",
+      "difficulty": 2
+    },
+    {
+      "suite": "libero_10",
+      "task_id": 1355,
+      "episode": 0,
+      "category": "Language Instructions",
+      "difficulty": 4
+    },
+    {
+      "suite": "libero_10",
+      "task_id": 1333,
+      "episode": 0,
+      "category": "Language Instructions",
+      "difficulty": 5
+    },
+    {
+      "suite": "libero_10",
+      "task_id": 1385,
+      "episode": 0,
+      "category": "Language Instructions",
+      "difficulty": 1
+    },
+    {
+      "suite": "libero_10",
+      "task_id": 1205,
+      "episode": 0,
+      "category": "Language Instructions",
+      "difficulty": 5
+    },
+    {
+      "suite": "libero_10",
+      "task_id": 1436,
+      "episode": 0,
+      "category": "Language Instructions",
+      "difficulty": 5
+    },
+    {
+      "suite": "libero_10",
+      "task_id": 2387,
+      "episode": 0,
+      "category": "Light Conditions",
+      "difficulty": 5
+    },
+    {
+      "suite": "libero_10",
+      "task_id": 2455,
+      "episode": 0,
+      "category": "Light Conditions",
+      "difficulty": 4
+    },
+    {
+      "suite": "libero_10",
+      "task_id": 2319,
+      "episode": 0,
+      "category": "Light Conditions",
+      "difficulty": 5
+    },
+    {
+      "suite": "libero_10",
+      "task_id": 2288,
+      "episode": 0,
+      "category": "Light Conditions",
+      "difficulty": 3
+    },
+    {
+      "suite": "libero_10",
+      "task_id": 2389,
+      "episode": 0,
+      "category": "Light Conditions",
+      "difficulty": 5
+    },
+    {
+      "suite": "libero_10",
+      "task_id": 2301,
+      "episode": 0,
+      "category": "Light Conditions",
+      "difficulty": 4
+    },
+    {
+      "suite": "libero_10",
+      "task_id": 2249,
+      "episode": 0,
+      "category": "Light Conditions",
+      "difficulty": 4
+    },
+    {
+      "suite": "libero_10",
+      "task_id": 2516,
+      "episode": 0,
+      "category": "Light Conditions",
+      "difficulty": 2
+    },
+    {
+      "suite": "libero_10",
+      "task_id": 2451,
+      "episode": 0,
+      "category": "Light Conditions",
+      "difficulty": 3
+    },
+    {
+      "suite": "libero_10",
+      "task_id": 2270,
+      "episode": 0,
+      "category": "Light Conditions",
+      "difficulty": 3
+    },
+    {
+      "suite": "libero_10",
+      "task_id": 2211,
+      "episode": 0,
+      "category": "Objects Layout",
+      "difficulty": 4
+    },
+    {
+      "suite": "libero_10",
+      "task_id": 2022,
+      "episode": 0,
+      "category": "Objects Layout",
+      "difficulty": 1
+    },
+    {
+      "suite": "libero_10",
+      "task_id": 2199,
+      "episode": 0,
+      "category": "Objects Layout",
+      "difficulty": 3
+    },
+    {
+      "suite": "libero_10",
+      "task_id": 2198,
+      "episode": 0,
+      "category": "Objects Layout",
+      "difficulty": 1
+    },
+    {
+      "suite": "libero_10",
+      "task_id": 2148,
+      "episode": 0,
+      "category": "Objects Layout",
+      "difficulty": 1
+    },
+    {
+      "suite": "libero_10",
+      "task_id": 2223,
+      "episode": 0,
+      "category": "Objects Layout",
+      "difficulty": 2
+    },
+    {
+      "suite": "libero_10",
+      "task_id": 2120,
+      "episode": 0,
+      "category": "Objects Layout",
+      "difficulty": 2
+    },
+    {
+      "suite": "libero_10",
+      "task_id": 1949,
+      "episode": 0,
+      "category": "Objects Layout",
+      "difficulty": 2
+    },
+    {
+      "suite": "libero_10",
+      "task_id": 2011,
+      "episode": 0,
+      "category": "Objects Layout",
+      "difficulty": 3
+    },
+    {
+      "suite": "libero_10",
+      "task_id": 2155,
+      "episode": 0,
+      "category": "Objects Layout",
+      "difficulty": 2
+    },
+    {
+      "suite": "libero_10",
+      "task_id": 484,
+      "episode": 0,
+      "category": "Robot Initial States",
+      "difficulty": 4
+    },
+    {
+      "suite": "libero_10",
+      "task_id": 433,
+      "episode": 0,
+      "category": "Robot Initial States",
+      "difficulty": 4
+    },
+    {
+      "suite": "libero_10",
+      "task_id": 679,
+      "episode": 0,
+      "category": "Robot Initial States",
+      "difficulty": 4
+    },
+    {
+      "suite": "libero_10",
+      "task_id": 492,
+      "episode": 0,
+      "category": "Robot Initial States",
+      "difficulty": 2
+    },
+    {
+      "suite": "libero_10",
+      "task_id": 671,
+      "episode": 0,
+      "category": "Robot Initial States",
+      "difficulty": 5
+    },
+    {
+      "suite": "libero_10",
+      "task_id": 456,
+      "episode": 0,
+      "category": "Robot Initial States",
+      "difficulty": 3
+    },
+    {
+      "suite": "libero_10",
+      "task_id": 450,
+      "episode": 0,
+      "category": "Robot Initial States",
+      "difficulty": 5
+    },
+    {
+      "suite": "libero_10",
+      "task_id": 650,
+      "episode": 0,
+      "category": "Robot Initial States",
+      "difficulty": 2
+    },
+    {
+      "suite": "libero_10",
+      "task_id": 364,
+      "episode": 0,
+      "category": "Robot Initial States",
+      "difficulty": 2
+    },
+    {
+      "suite": "libero_10",
+      "task_id": 559,
+      "episode": 0,
+      "category": "Robot Initial States",
+      "difficulty": 3
+    },
+    {
+      "suite": "libero_10",
+      "task_id": 1696,
+      "episode": 0,
+      "category": "Sensor Noise",
+      "difficulty": 4
+    },
+    {
+      "suite": "libero_10",
+      "task_id": 1781,
+      "episode": 0,
+      "category": "Sensor Noise",
+      "difficulty": 2
+    },
+    {
+      "suite": "libero_10",
+      "task_id": 1510,
+      "episode": 0,
+      "category": "Sensor Noise",
+      "difficulty": 4
+    },
+    {
+      "suite": "libero_10",
+      "task_id": 1817,
+      "episode": 0,
+      "category": "Sensor Noise",
+      "difficulty": 1
+    },
+    {
+      "suite": "libero_10",
+      "task_id": 1782,
+      "episode": 0,
+      "category": "Sensor Noise",
+      "difficulty": 2
+    },
+    {
+      "suite": "libero_10",
+      "task_id": 1679,
+      "episode": 0,
+      "category": "Sensor Noise",
+      "difficulty": 3
+    },
+    {
+      "suite": "libero_10",
+      "task_id": 1895,
+      "episode": 0,
+      "category": "Sensor Noise",
+      "difficulty": 4
+    },
+    {
+      "suite": "libero_10",
+      "task_id": 1801,
+      "episode": 0,
+      "category": "Sensor Noise",
+      "difficulty": 2
+    },
+    {
+      "suite": "libero_10",
+      "task_id": 1923,
+      "episode": 0,
+      "category": "Sensor Noise",
+      "difficulty": 5
+    },
+    {
+      "suite": "libero_10",
+      "task_id": 1879,
+      "episode": 0,
+      "category": "Sensor Noise",
+      "difficulty": 5
+    }
+  ]
+}

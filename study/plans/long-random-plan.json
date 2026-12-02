@@ -1,0 +1,28 @@
+{
+ "registered": "2026-10-21T07:58 local; random-search control for the long DYCORS result on Object 4 scene 1001: same scene, plain official pi0.5, same objective, up to 1,000 evaluations, stop at 3 successes; x = 0 then uniform x.",
+ "server_script": "serve_policy_official.py",
+ "stages": [
+  {
+   "name": "long-random-object-4-1001",
+   "output": "runs/long-random-object-4-1001",
+   "script": "long_dycors.py",
+   "report": "report_scene_dycors.py",
+   "args": [
+    "--scenes",
+    "libero_object_swap:4:1001",
+    "--budget",
+    "1000",
+    "--target",
+    "3",
+    "--workers",
+    "8",
+    "--replan",
+    "5",
+    "--seed",
+    "7",
+    "--method",
+    "random"
+   ]
+  }
+ ]
+}

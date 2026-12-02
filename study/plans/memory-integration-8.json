@@ -1,0 +1,46 @@
+{
+  "benchmark": "libero",
+  "label": "robot memory integration check only; not a benchmark score",
+  "jobs": [
+    {
+      "suite": "libero_spatial",
+      "task_id": 0,
+      "episode": 0
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 0,
+      "episode": 1
+    },
+    {
+      "suite": "libero_object",
+      "task_id": 0,
+      "episode": 0
+    },
+    {
+      "suite": "libero_object",
+      "task_id": 0,
+      "episode": 1
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 0,
+      "episode": 0
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 0,
+      "episode": 1
+    },
+    {
+      "suite": "libero_10",
+      "task_id": 0,
+      "episode": 0
+    },
+    {
+      "suite": "libero_10",
+      "task_id": 0,
+      "episode": 1
+    }
+  ]
+}

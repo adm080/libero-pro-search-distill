@@ -1,0 +1,258 @@
+{
+ "registered": "long DYCORS on PC2 during round-2 training, as a curriculum (make_long_plan.py): tasks the round-1 model solves rarely but not never (1 to 10 of 50) first, easier first, then tasks at 0/50, closest first; one scene per task.",
+ "server_script": "serve_policy_round1.py",
+ "stages": [
+  {
+   "name": "long-dycors-r1m-object-9-1007",
+   "output": "runs/long-dycors-r1m-object-9-1007",
+   "script": "long_dycors.py",
+   "report": "report_scene_dycors.py",
+   "about": "object 9: round-1 model 7/50 on the official test; scene 1007, best try ended 1.7 cm short",
+   "args": [
+    "--scenes",
+    "libero_object_swap:9:1007",
+    "--budget",
+    "1000",
+    "--target",
+    "3",
+    "--workers",
+    "8",
+    "--replan",
+    "5",
+    "--seed",
+    "7"
+   ]
+  },
+  {
+   "name": "long-dycors-r1m-goal-9-1001",
+   "output": "runs/long-dycors-r1m-goal-9-1001",
+   "script": "long_dycors.py",
+   "report": "report_scene_dycors.py",
+   "about": "goal 9: round-1 model 1/50 on the official test; scene 1001, plain pi0.5 solved it once",
+   "args": [
+    "--scenes",
+    "libero_goal_swap:9:1001",
+    "--budget",
+    "1000",
+    "--target",
+    "3",
+    "--workers",
+    "8",
+    "--replan",
+    "5",
+    "--seed",
+    "7"
+   ]
+  },
+  {
+   "name": "long-dycors-r1m-goal-5-1003",
+   "output": "runs/long-dycors-r1m-goal-5-1003",
+   "script": "long_dycors.py",
+   "report": "report_scene_dycors.py",
+   "about": "goal 5: round-1 model 0/50 on the official test; scene 1003, plain pi0.5 solved it once",
+   "args": [
+    "--scenes",
+    "libero_goal_swap:5:1003",
+    "--budget",
+    "1000",
+    "--target",
+    "3",
+    "--workers",
+    "8",
+    "--replan",
+    "5",
+    "--seed",
+    "7"
+   ]
+  },
+  {
+   "name": "long-dycors-r1m-object-4-1001",
+   "output": "runs/long-dycors-r1m-object-4-1001",
+   "script": "long_dycors.py",
+   "report": "report_scene_dycors.py",
+   "about": "object 4: round-1 model 0/50 on the official test; scene 1001, plain pi0.5 solved it once",
+   "args": [
+    "--scenes",
+    "libero_object_swap:4:1001",
+    "--budget",
+    "1000",
+    "--target",
+    "3",
+    "--workers",
+    "8",
+    "--replan",
+    "5",
+    "--seed",
+    "7"
+   ]
+  },
+  {
+   "name": "long-dycors-r1m-long-6-1002",
+   "output": "runs/long-dycors-r1m-long-6-1002",
+   "script": "long_dycors.py",
+   "report": "report_scene_dycors.py",
+   "about": "long 6: round-1 model 0/50 on the official test; scene 1002, best try ended 2.4 cm short",
+   "args": [
+    "--scenes",
+    "libero_10_swap:6:1002",
+    "--budget",
+    "1000",
+    "--target",
+    "3",
+    "--workers",
+    "8",
+    "--replan",
+    "5",
+    "--seed",
+    "7"
+   ]
+  },
+  {
+   "name": "long-dycors-r1m-long-0-1000",
+   "output": "runs/long-dycors-r1m-long-0-1000",
+   "script": "long_dycors.py",
+   "report": "report_scene_dycors.py",
+   "about": "long 0: round-1 model 0/50 on the official test; scene 1000, best try ended 2.6 cm short",
+   "args": [
+    "--scenes",
+    "libero_10_swap:0:1000",
+    "--budget",
+    "1000",
+    "--target",
+    "3",
+    "--workers",
+    "8",
+    "--replan",
+    "5",
+    "--seed",
+    "7"
+   ]
+  },
+  {
+   "name": "long-dycors-r1m-long-4-1001",
+   "output": "runs/long-dycors-r1m-long-4-1001",
+   "script": "long_dycors.py",
+   "report": "report_scene_dycors.py",
+   "about": "long 4: round-1 model 0/50 on the official test; scene 1001, best try ended 3.1 cm short",
+   "args": [
+    "--scenes",
+    "libero_10_swap:4:1001",
+    "--budget",
+    "1000",
+    "--target",
+    "3",
+    "--workers",
+    "8",
+    "--replan",
+    "5",
+    "--seed",
+    "7"
+   ]
+  },
+  {
+   "name": "long-dycors-r1m-long-8-1043",
+   "output": "runs/long-dycors-r1m-long-8-1043",
+   "script": "long_dycors.py",
+   "report": "report_scene_dycors.py",
+   "about": "long 8: round-1 model 0/50 on the official test; scene 1043, best try ended 8.8 cm short",
+   "args": [
+    "--scenes",
+    "libero_10_swap:8:1043",
+    "--budget",
+    "1000",
+    "--target",
+    "3",
+    "--workers",
+    "8",
+    "--replan",
+    "5",
+    "--seed",
+    "7"
+   ]
+  },
+  {
+   "name": "long-dycors-r1m-long-7-1042",
+   "output": "runs/long-dycors-r1m-long-7-1042",
+   "script": "long_dycors.py",
+   "report": "report_scene_dycors.py",
+   "about": "long 7: round-1 model 0/50 on the official test; scene 1042, best try ended 12.2 cm short",
+   "args": [
+    "--scenes",
+    "libero_10_swap:7:1042",
+    "--budget",
+    "1000",
+    "--target",
+    "3",
+    "--workers",
+    "8",
+    "--replan",
+    "5",
+    "--seed",
+    "7"
+   ]
+  },
+  {
+   "name": "long-dycors-r1m-long-9-1043",
+   "output": "runs/long-dycors-r1m-long-9-1043",
+   "script": "long_dycors.py",
+   "report": "report_scene_dycors.py",
+   "about": "long 9: round-1 model 0/50 on the official test; scene 1043, best try ended 14.4 cm short",
+   "args": [
+    "--scenes",
+    "libero_10_swap:9:1043",
+    "--budget",
+    "1000",
+    "--target",
+    "3",
+    "--workers",
+    "8",
+    "--replan",
+    "5",
+    "--seed",
+    "7"
+   ]
+  },
+  {
+   "name": "long-dycors-r1m-goal-2-1000",
+   "output": "runs/long-dycors-r1m-goal-2-1000",
+   "script": "long_dycors.py",
+   "report": "report_scene_dycors.py",
+   "about": "goal 2: round-1 model 0/50 on the official test; scene 1000, best try ended 21.5 cm short",
+   "args": [
+    "--scenes",
+    "libero_goal_swap:2:1000",
+    "--budget",
+    "1000",
+    "--target",
+    "3",
+    "--workers",
+    "8",
+    "--replan",
+    "5",
+    "--seed",
+    "7"
+   ]
+  },
+  {
+   "name": "long-dycors-r1m-long-3-1003",
+   "output": "runs/long-dycors-r1m-long-3-1003",
+   "script": "long_dycors.py",
+   "report": "report_scene_dycors.py",
+   "about": "long 3: round-1 model 0/50 on the official test; scene 1003, best try ended 22.6 cm short",
+   "args": [
+    "--scenes",
+    "libero_10_swap:3:1003",
+    "--budget",
+    "1000",
+    "--target",
+    "3",
+    "--workers",
+    "8",
+    "--replan",
+    "5",
+    "--seed",
+    "7"
+   ]
+  }
+ ]
+}

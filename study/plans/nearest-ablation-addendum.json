@@ -1,0 +1,26 @@
+{
+  "reason": "Avoid using a second zero-correction method as the only retrieval comparison",
+  "automatic_nearest_selection": {
+    "method": "nearest",
+    "state_weight": 0.5,
+    "neighbors": 1,
+    "bandwidth": 1.0,
+    "ridge": 0.01,
+    "alpha": 0.0,
+    "clip": 0.1
+  },
+  "positive_ablation": {
+    "method": "nearest",
+    "state_weight": 0.5,
+    "neighbors": 1,
+    "bandwidth": 1.0,
+    "ridge": 0.01,
+    "alpha": 0.25,
+    "clip": 0.1,
+    "ablation": "positive-only validation selection; unrestricted nearest-neighbor selected alpha=0"
+  },
+  "selection_data": "validation trajectories only",
+  "robot_outcomes_used_for_selection": false,
+  "episode_plans": "unchanged",
+  "created_unix": 1792374304.3558936
+}

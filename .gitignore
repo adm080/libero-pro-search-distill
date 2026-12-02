@@ -1,0 +1,23 @@
+# Environments, weights, datasets and simulator assets are downloaded, never committed
+.venv*/
+vendor/
+checkpoints/
+downloads/
+datasets/
+runtime/
+__pycache__/
+*.log
+*.err
+*.out
+
+# Raw run output (episodes, videos, successes); the Markdown reports are committed
+study/runs/**/*.jsonl
+study/runs/**/*.json
+study/runs/**/*.mp4
+study/runs/**/*.png
+study/runs/**/*.npz
+study/runs/**/successes/
+
+# Second-PC coordination state
+study/pc2-*.json
+study/pc2-*.log

@@ -1,0 +1,24 @@
+# Per-scene DYCORS: libero_10_swap task 5
+
+Lever: 8 noise knobs; fixed base noise per scene (deterministic objective); stop at 1 successes or 1 tries; 5 actions per replan.
+
+| Scene | Plain pi0.5 (x = 0) | Tries | Successes | First success at try |
+|---:|:---:|---:|---:|---:|
+| 1100 | success | 1 | 1 | 0 |
+| 1101 | fail | 1 | 0 | - |
+| 1102 | success | 1 | 1 | 0 |
+| 1103 | fail | 1 | 0 | - |
+| 1104 | fail | 1 | 0 | - |
+| 1105 | success | 1 | 1 | 0 |
+| 1106 | success | 1 | 1 | 0 |
+| 1107 | fail | 1 | 0 | - |
+| 1108 | success | 1 | 1 | 0 |
+| 1109 | success | 1 | 1 | 0 |
+| 1110 | success | 1 | 1 | 0 |
+| 1111 | fail | 1 | 0 | - |
+| 1112 | fail | 1 | 0 | - |
+| 1113 | fail | 1 | 0 | - |
+| 1114 | fail | 1 | 0 | - |
+| 1115 | success | 1 | 1 | 0 |
+
+Scenes with at least one success: 8/16; plain pi0.5 succeeded in 8/16; total tries 16; successful episodes saved 8.

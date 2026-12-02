@@ -1,0 +1,47 @@
+{
+ "registered": "2026-10-20T23:15 local; user-requested long DYCORS test on scenes from tasks where plain pi0.5 fails every official scene and tonight's short search found nothing: symmetric Latin hypercube (2(d+1) = 18 points), DYCORS with restart when sigma reaches its minimum, up to 1000 evaluations per scene, stop at 3 successes; 8 parallel evaluations per round. Stage A: Object 4 scene 1001 (ketchup -> basket; best short-search try 12 cm short) and Goal 2 scene 1000 (wine bottle on top of the cabinet; 28 cm short, no progress). Stage B: Long 0 scene 1000 (alphabet soup + tomato sauce -> basket; one of the two items placed in the short search). Goal 0 excluded: a drawer goal has no distance, so every failure scores the same and the surrogate gets no signal.",
+ "server_script": "serve_policy_official.py",
+ "stages": [
+  {
+   "name": "long-dycors-a",
+   "output": "runs/long-dycors-a",
+   "script": "long_dycors.py",
+   "report": "report_scene_dycors.py",
+   "args": [
+    "--scenes",
+    "libero_object_swap:4:1001",
+    "libero_goal_swap:2:1000",
+    "--budget",
+    "1000",
+    "--target",
+    "3",
+    "--workers",
+    "8",
+    "--replan",
+    "5",
+    "--seed",
+    "7"
+   ]
+  },
+  {
+   "name": "long-dycors-b",
+   "output": "runs/long-dycors-b",
+   "script": "long_dycors.py",
+   "report": "report_scene_dycors.py",
+   "args": [
+    "--scenes",
+    "libero_10_swap:0:1000",
+    "--budget",
+    "1000",
+    "--target",
+    "3",
+    "--workers",
+    "8",
+    "--replan",
+    "5",
+    "--seed",
+    "7"
+   ]
+  }
+ ]
+}
